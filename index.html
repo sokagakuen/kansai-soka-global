@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界市民を育む 国際交流・グローバル教育｜関西創価学園</title>
+<meta name="description" content="関西創価学園（小学校・中学校・高校）の国際交流活動一覧。海外研修、国内でのグローバル教育、オンライン交流、特別講演など全24活動を校種別にご紹介します。">
+<meta property="og:title" content="世界市民を育む 国際交流・グローバル教育｜関西創価学園">
+<meta property="og:description" content="小学校・中学校・高校の国際交流活動 全24活動を校種別にご紹介します。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/jh-2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2a6fdb; --blue-d:#1d56b3; --blue-l:#eaf2fe;
+  --gold:#ffd25a; --ink:#1f2a3a; --sub:#5b6778; --line:#dde5f0; --bg:#f6f8fb;
+  --es:#2f9e5b; --es-l:#e6f5ec;
+  --jh:#2a6fdb; --jh-l:#e3eefd;
+  --hs:#e0782b; --hs-l:#fdf0e4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15px}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.brand{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--sub);line-height:1.2}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a.tab{display:block;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink);border:1px solid var(--line)}
+.nav a.tab.es{color:var(--es)} .nav a.tab.jh{color:var(--jh)} .nav a.tab.hs{color:var(--hs)}
+.nav a.tab:hover{background:var(--bg)}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-d) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.06)}
+.hero .wrap{padding-top:56px;padding-bottom:40px;position:relative;z-index:1}
+.eyebrow{font-size:13px;letter-spacing:.08em;opacity:.85;margin:0 0 10px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(28px,5vw,46px);line-height:1.35;margin:0 0 14px}
+.hero h1 span{color:var(--gold);display:block}
+.hero .sub{margin:0 0 30px;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;border-top:1px solid rgba(255,255,255,.3);padding-top:22px}
+.stat{all:unset;cursor:pointer;padding:10px 12px;border-radius:12px;transition:background .2s}
+.stat:hover{background:rgba(255,255,255,.1)}
+.stat.active{background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
+.stat:focus-visible{outline:2px solid var(--gold)}
+.stat .num{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(28px,4vw,40px);color:var(--gold);line-height:1.1}
+.stat .lbl{font-size:12px;opacity:.95}
+.hint{font-size:12px;opacity:.75;margin:10px 0 0}
+
+.intro{background:var(--blue-l);border-left:4px solid var(--blue);padding:18px 22px;border-radius:0 10px 10px 0;margin:32px 0 8px}
+.intro p{margin:0}
+.filter-note{font-size:13px;color:var(--sub);margin:12px 0 0;min-height:1.5em}
+.filter-note button{all:unset;cursor:pointer;color:var(--blue);text-decoration:underline;margin-left:8px}
+
+/* school sections */
+.school{margin:44px 0 56px}
+.school-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:18px 22px;border-radius:14px 14px 0 0;border-bottom:3px solid}
+.school-elementary .school-head{background:var(--es-l);border-color:var(--es)}
+.school-junior .school-head{background:var(--jh-l);border-color:var(--jh)}
+.school-high .school-head{background:var(--hs-l);border-color:var(--hs)}
+.school-en{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sub)}
+.school h2{font-family:"Noto Serif JP",serif;font-size:28px;margin:0;display:flex;align-items:center;gap:12px}
+.count{font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:700;border:1.5px solid currentColor;border-radius:999px;padding:2px 12px}
+.count b{font-size:16px}
+.school-elementary h2{color:var(--es)} .school-junior h2{color:var(--jh)} .school-high h2{color:var(--hs)}
+.school-lead{margin:0;font-size:14px;color:var(--ink);font-weight:500}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 2px rgba(20,40,80,.04);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,40,80,.08)}
+.card[hidden]{display:none}
+.card-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+.icon{flex:0 0 40px;height:40px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-size:21px}
+.card h3{font-size:16px;margin:0 0 4px;line-height:1.45}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 10px;border-radius:999px}
+.tag-abroad{background:#e3eefd;color:#1d56b3}
+.tag-domestic{background:#e3f5e9;color:#237a46}
+.tag-online{background:#efe7fb;color:#6a3fb5}
+.tag-exchange{background:#fde6ef;color:#b8326a}
+.tag-career{background:#fff1d6;color:#9a6200}
+.meta{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.meta li{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 9px;color:var(--sub)}
+.card p{margin:0;font-size:14px}
+.empty{color:var(--sub);font-size:14px;padding:12px 4px}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.gallery figcaption{font-size:12px;color:var(--sub);text-align:center;margin-top:6px}
+
+footer{background:var(--blue);color:#fff;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:22px;padding-bottom:22px}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .3s}
+.totop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:14px}
+  .brand small{display:none}
+  .nav a.tab{padding:5px 10px;font-size:13px}
+  .cards{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:first-child{grid-column:1/-1}
+  .school-head{padding:16px}
+  .school h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="校種">
+  <div class="wrap">
+    <a class="brand" href="#top">関西創価学園<small>グローバル教育推進室</small></a>
+    <ul>
+      <li><a class="tab es" href="#elementary">小学校</a></li>
+      <li><a class="tab jh" href="#junior">中学校</a></li>
+      <li><a class="tab hs" href="#high">高校</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">関西創価学園　グローバル教育推進室</p>
+    <h1>世界市民を育む<span>国際交流・グローバル教育</span></h1>
+    <p class="sub">小学校・中学校・高校の国際交流活動　全活動一覧</p>
+    <div class="stats" role="group" aria-label="活動の種類で絞り込み">
+        <button class="stat active" data-filter="all" aria-pressed="true">
+          <span class="num">24</span><span class="lbl">活動総数</span>
+        </button>
+        <button class="stat" data-filter="abroad" aria-pressed="false">
+          <span class="num">7</span><span class="lbl">海外研修</span>
+        </button>
+        <button class="stat" data-filter="domestic" aria-pressed="false">
+          <span class="num">8</span><span class="lbl">国内グローバル教育</span>
+        </button>
+        <button class="stat" data-filter="online" aria-pressed="false">
+          <span class="num">3</span><span class="lbl">オンライン交流</span>
+        </button>
+        <button class="stat" data-filter="exchange" aria-pressed="false">
+          <span class="num">6</span><span class="lbl">交流・進路・講演</span>
+        </button>
+    </div>
+    <p class="hint">※ 数字をクリックすると、その種類の活動だけを表示できます</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <p>グローバルリーダーの育成を掲げ、小学校から高校まで、海外研修・国内での交流・オンライン交流・特別講演など、多彩な国際交流に取り組んでいます。学校ごとの活動を、校種別にご紹介します。</p>
+  </div>
+  <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+  <section class="school school-elementary" id="elementary">
+    <div class="school-head">
+      <div class="school-title">
+        <span class="school-en">Elementary School</span>
+        <h2>小学校 <span class="count"><b>6</b>活動</span></h2>
+      </div>
+      <p class="school-lead">世界の料理や留学生との交流から、英語への一歩を</p>
+    </div>
+    <div class="cards">
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🎭</span>
+            <div>
+              <h3>Special English Day</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>1〜4年・約400名</li><li>3月・12月</li></ul>
+          <p>英語劇・お店屋さん・キャンパスツアーなど体験型コミュニケーション活動。中高の英語科教員との交流も行う、学習の総まとめイベント。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🤝</span>
+            <div>
+              <h3>SUA学生との交流</h3>
+              <span class="tag tag-exchange">学校間・来賓交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>6年生全クラス</li><li>7月・年1回</li></ul>
+          <p>現役SUA学生が英語で自己紹介・大学紹介。インタビュータイムを通じて、SUA進学・留学への夢を育む機会。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🌏</span>
+            <div>
+              <h3>グローバルキャンプ</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>5年生全員・留学生30名</li><li>9月・年1回</li></ul>
+          <p>創価大学の留学生とオールイングリッシュで交流。グループ活動、キャンパスツアー、全体交流会（パフォーマンス含む）。</p>
+        </article>
+        <article class="card" data-cat="online">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">💻</span>
+            <div>
+              <h3>セイハオンライン留学</h3>
+              <span class="tag tag-online">オンライン交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>6年生全員</li><li>1月・年1回</li></ul>
+          <p>フィリピン・セブ島とZoomでつなぎ、少人数グループで入国審査シミュレーション、日本文化プレゼン、バーチャルツアーを体験。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🗣️</span>
+            <div>
+              <h3>LC学生との交流</h3>
+              <span class="tag tag-exchange">学校間・来賓交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>6年生全クラス・高校LC生20名</li><li>3月・年1回</li></ul>
+          <p>高校LCの生徒が英語でプレゼンやゲームを行い交流。高校生の発信力向上と小学生の英語への興味喚起を同時に実現。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🍽️</span>
+            <div>
+              <h3>世界の給食</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>全児童・教職員</li><li>月1回程度</li></ul>
+          <p>世界の料理を月替わりで給食に提供。手作りデザートも取り入れ、食を通じて日常的に国際理解を深める。</p>
+        </article>
+    </div>
+    <p class="empty" hidden>この校種には該当する活動がありません。</p>
+    <div class="gallery">
+        <figure><img src="images/es-1.jpg" alt="LC学生との交流" loading="lazy"><figcaption>LC学生との交流</figcaption></figure>
+        <figure><img src="images/es-2.jpg" alt="Special English Day" loading="lazy"><figcaption>Special English Day</figcaption></figure>
+        <figure><img src="images/es-3.jpg" alt="Special English Day" loading="lazy"><figcaption>Special English Day</figcaption></figure>
+        <figure><img src="images/es-4.jpg" alt="グローバルキャンプ" loading="lazy"><figcaption>グローバルキャンプ</figcaption></figure>
+    </div>
+  </section>
+  <section class="school school-junior" id="junior">
+    <div class="school-head">
+      <div class="school-title">
+        <span class="school-en">Junior High School</span>
+        <h2>中学校 <span class="count"><b>6</b>活動</span></h2>
+      </div>
+      <p class="school-lead">海外研修と留学生交流で、世界を肌で感じる</p>
+    </div>
+    <div class="cards">
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">✈️</span>
+            <div>
+              <h3>アメリカ創価大学研修</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>中2・8名、中3・12名</li><li>年1回・1週間程度</li></ul>
+          <p>SUAキャンパスで東京・ブラジル創価学園の生徒と合同で語学研修。実践的な英語と国際的な友情を育む。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🌴</span>
+            <div>
+              <h3>シンガポール グローバルマインド研修</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>中2・8名、中3・8名</li><li>7月・1週間程度（2026年度に第1回）</li></ul>
+          <p>教育機関訪問、シンガポール創価幼稚園との交流、ホームステイを通じ、多民族・多文化国家で世界市民の素養を磨く体験型研修。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🌏</span>
+            <div>
+              <h3>グローバルキャンプ</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>中1・190名</li><li>9月第1土曜・年1回</li></ul>
+          <p>創価大学の留学生30名ほどを迎え、オールイングリッシュで全体・グループ交流。一人ひとりへのおみやげが交流の温かさを象徴。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🏕️</span>
+            <div>
+              <h3>English Immersion Program</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>中2全員</li><li>3学期最初・2日間</li></ul>
+          <p>2日間、英語漬けで過ごすオールイングリッシュのプログラム。英語でのコミュニケーション能力の向上を目指す。</p>
+        </article>
+        <article class="card" data-cat="online">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">💬</span>
+            <div>
+              <h3>オンライン英会話 chatty</h3>
+              <span class="tag tag-online">オンライン交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>全学年</li><li>年5回程度</li></ul>
+          <p>ネイティブ講師とオンラインでマンツーマンの英会話。一人ひとりが英語で話す経験を重ねる。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🎓</span>
+            <div>
+              <h3>SUA学生との交流（進路）</h3>
+              <span class="tag tag-career">進路・講演</span>
+            </div>
+          </div>
+          <ul class="meta"><li>中・高の希望者</li><li>6月中旬〜下旬</li></ul>
+          <p>関西高校卒業後にSUAへ進学した先輩から、海外大学進学の体験談を直接聞ける貴重な機会。</p>
+        </article>
+    </div>
+    <p class="empty" hidden>この校種には該当する活動がありません。</p>
+    <div class="gallery">
+        <figure><img src="images/jh-1.jpg" alt="アメリカ創価大学研修" loading="lazy"><figcaption>アメリカ創価大学研修</figcaption></figure>
+        <figure><img src="images/jh-2.jpg" alt="シンガポール グローバルマインド研修" loading="lazy"><figcaption>シンガポール グローバルマインド研修</figcaption></figure>
+        <figure><img src="images/jh-3.jpg" alt="グローバルキャンプ" loading="lazy"><figcaption>グローバルキャンプ</figcaption></figure>
+        <figure><img src="images/jh-4.jpg" alt="グローバルキャンプ" loading="lazy"><figcaption>グローバルキャンプ</figcaption></figure>
+    </div>
+  </section>
+  <section class="school school-high" id="high">
+    <div class="school-head">
+      <div class="school-title">
+        <span class="school-en">High School</span>
+        <h2>高校 <span class="count"><b>12</b>活動</span></h2>
+      </div>
+      <p class="school-lead">海外研修・国際会議・オンライン交流まで幅広く</p>
+    </div>
+    <div class="cards">
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🌏</span>
+            <div>
+              <h3>グローバルキャンプ</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高1希望者・88名（2025年度）</li><li>9月</li></ul>
+          <p>13か国32名の留学生とオールイングリッシュで交流。キャンパスツアーとグループワークが中心で、英語学習の大きな動機づけに。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">✈️</span>
+            <div>
+              <h3>マレーシア語学研修</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高1・高2・14名</li><li>毎年2月頃</li></ul>
+          <p>マレーシア公開大学で授業を受け、観光も行う。幅広い生徒が参加できる海外研修として好評。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🔬</span>
+            <div>
+              <h3>海外フィールドワーク</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高1〜高3</li><li>毎年1月末</li></ul>
+          <p>ロサンゼルス・サンディエゴで大学や高校を訪問。世界的課題について、大学教授や専門家から英語で講義を受け討議。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🏠</span>
+            <div>
+              <h3>グラウアー交流</h3>
+              <span class="tag tag-exchange">学校間・来賓交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高校生・ホームステイ20名程度</li><li>9月中旬（隔年が目標）</li></ul>
+          <p>グラウアースクールの生徒を2泊3日で受け入れ。授業参加とホームステイを通じ、日本文化を英語で伝える経験に。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🌊</span>
+            <div>
+              <h3>世界津波の日 高校生サミット</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高校生代表・3名</li><li>10月頃</li></ul>
+          <p>防災・減災について国内外の高校生と議論し、アクションプランを作成。活動はすべて英語で行う。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🕊️</span>
+            <div>
+              <h3>CIF（Critical Issues Forum）</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高1〜高2・2名</li><li>例年3月末（7月開催の実績あり）</li></ul>
+          <p>米・日・印・パキスタン・ノルウェーの高校生が、核廃絶をテーマに国際会議で研究発表とディスカッション。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🎓</span>
+            <div>
+              <h3>SUA学生との交流（来賓）</h3>
+              <span class="tag tag-exchange">学校間・来賓交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>各学年の特講・約80名</li><li>毎年7月頃</li></ul>
+          <p>本校卒業生でSUAに進学した現役生が在校生と交流。激励やアドバイスをもらえる機会。</p>
+        </article>
+        <article class="card" data-cat="online">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🖥️</span>
+            <div>
+              <h3>GH・SISM・LCオンライン交流</h3>
+              <span class="tag tag-online">オンライン交流</span>
+            </div>
+          </div>
+          <ul class="meta"><li>LCメンバー約24名ほか</li><li>6月〜2月・月1回（年7回程度）</li></ul>
+          <p>「世界市民」に関する池田先生の海外大学講演などを事前課題に、GH・SISM・LCの3校がブレイクアウトルームで討議。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🛫</span>
+            <div>
+              <h3>トビタテ！留学JAPAN</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高1〜高3</li><li>夏休み期間中</li></ul>
+          <p>文部科学省の留学支援プログラムへの応募を学校が支援。合格者は夏休みに留学。世界に目を向け、未来を考えるきっかけに。</p>
+        </article>
+        <article class="card" data-cat="abroad">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🍁</span>
+            <div>
+              <h3>カナダ平和サミット</h3>
+              <span class="tag tag-abroad">海外研修</span>
+            </div>
+          </div>
+          <ul class="meta"><li>LCから2名</li><li>10月末〜11月上旬</li></ul>
+          <p>カナダ国立人権博物館で核廃絶をテーマに60分の研究発表。ゲルフ・ハンバー大学訪問やナイアガラ訪問で創立者の平和旅も学ぶ。</p>
+        </article>
+        <article class="card" data-cat="domestic">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🎪</span>
+            <div>
+              <h3>LC Fair</h3>
+              <span class="tag tag-domestic">国内GL教育</span>
+            </div>
+          </div>
+          <ul class="meta"><li>50名以上（中学生も参加）</li><li>2月</li></ul>
+          <p>LC主催のイベント。ディスカッション・プレゼン・演劇の3部屋を用意。ゲルフ・ハンバー大学の来校に合わせて開催。</p>
+        </article>
+        <article class="card" data-cat="exchange">
+          <div class="card-head">
+            <span class="icon" aria-hidden="true">🎤</span>
+            <div>
+              <h3>GCS（Global Citizenship Seminar）</h3>
+              <span class="tag tag-career">進路・講演</span>
+            </div>
+          </div>
+          <ul class="meta"><li>高校生全員</li><li>学期に1回</li></ul>
+          <p>外部講師を池田記念講堂に迎え、高校3学年全員で講演を聴講。事前学習、質疑応答、希望者の少人数懇談会も。</p>
+        </article>
+    </div>
+    <p class="empty" hidden>この校種には該当する活動がありません。</p>
+    <div class="gallery">
+        <figure><img src="images/hs-1.jpg" alt="LC特別講演" loading="lazy"><figcaption>LC特別講演</figcaption></figure>
+        <figure><img src="images/hs-2.jpg" alt="SISMオンライン交流" loading="lazy"><figcaption>SISMオンライン交流</figcaption></figure>
+        <figure><img src="images/hs-3.jpg" alt="カナダ平和サミット" loading="lazy"><figcaption>カナダ平和サミット</figcaption></figure>
+        <figure><img src="images/hs-4.jpg" alt="カナダ平和サミット" loading="lazy"><figcaption>カナダ平和サミット</figcaption></figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>関西創価学園　グローバル教育推進室</span>
+    <span>Global Education Promotion Office</span>
+  </div>
+</footer>
+<a class="totop" href="#top" aria-label="ページの先頭へ">↑</a>
+
+<script>
+(function(){
+  var btns = document.querySelectorAll('.stat');
+  var note = document.getElementById('filterNote');
+  function apply(key, label){
+    btns.forEach(function(b){
+      var on = b.dataset.filter === key;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.school').forEach(function(sec){
+      var shown = 0;
+      sec.querySelectorAll('.card').forEach(function(c){
+        var vis = key === 'all' || c.dataset.cat === key;
+        c.hidden = !vis; if (vis) shown++;
+      });
+      sec.querySelector('.count b').textContent = shown;
+      sec.querySelector('.empty').hidden = shown !== 0;
+    });
+    if (key === 'all') { note.innerHTML = ''; }
+    else {
+      note.innerHTML = '「' + label + '」の活動を表示中<button type="button" id="resetBtn">すべて表示</button>';
+      document.getElementById('resetBtn').onclick = function(){ apply('all'); };
+    }
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.dataset.filter;
+      apply(b.classList.contains('active') && k !== 'all' ? 'all' : k, b.querySelector('.lbl').textContent);
+      if (k !== 'all') document.querySelector('.intro').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+  var top = document.querySelector('.totop');
+  window.addEventListener('scroll', function(){ top.classList.toggle('show', window.scrollY > 600); }, {passive:true});
+})();
+</script>
+</body>
+</html>
